@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muñoz Software Solutions</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f4f4f9;
+      color: #333;
+    }
+
+    header {
+      background: url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+    }
+
+    header h1 {
+      font-size: 3.5rem;
+      background: rgba(0,0,0,0.5);
+      padding: 20px 40px;
+      border-radius: 15px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #111;
+      padding: 15px;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 20px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #00aced;
+    }
+
+    section {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 40px;
+      font-size: 2.5rem;
+      color: #111;
+    }
+
+    .catalogo {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 25px;
+    }
+
+    .card {
+      background: white;
+      border-radius: 15px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card h3 {
+      margin: 20px 0 10px;
+    }
+
+    .card p {
+      padding: 0 15px 20px;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: #111;
+      color: white;
+      padding: 30px 20px;
+      text-align: center;
+    }
+
+    footer p {
+      margin: 5px 0;
+    }
+
+    footer a {
+      color: #00aced;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Encabezado -->
+  <header>
+    <h1>Muñoz Software Solutions</h1>
+  </header>
+
+  <!-- Menú -->
+  <nav>
+    <a href="#servicios">Servicios</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <!-- Catálogo -->
+  <section id="servicios">
+    <h2>Nuestros Servicios</h2>
+    <div class="catalogo">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80" alt="Desarrollo de Software">
+        <h3>Desarrollo de Software</h3>
+        <p>Soluciones a medida en aplicaciones de escritorio, móviles y sistemas personalizados.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1508780709619-79562169bc64?auto=format&fit=crop&w=800&q=80" alt="Mantenimiento Tecnológico">
+        <h3>Mantenimiento Tecnológico</h3>
+        <p>Soporte y mantenimiento de sistemas, optimización de rendimiento y seguridad.</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80" alt="Sitios Web">
+        <h3>Creación de Sitios Web</h3>
+        <p>Diseño moderno, responsivo y optimizado para buscadores (SEO).</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=800&q=80" alt="Bases de Datos">
+        <h3>Gestión de Bases de Datos</h3>
+        <p>Diseño, implementación y administración de bases de datos seguras y escalables.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section id="contacto">
+    <h2>Contáctanos</h2>
+    <form action="https://formspree.io/f/movnjoov" method="POST" style="max-width:600px; margin:0 auto;">
+      <input type="text" name="nombre" placeholder="Tu nombre" required style="width:100%; padding:12px; margin-bottom:15px;">
+      <input type="email" name="email" placeholder="Tu correo" required style="width:100%; padding:12px; margin-bottom:15px;">
+      <textarea name="mensaje" rows="6" placeholder="Tu mensaje" required style="width:100%; padding:12px; margin-bottom:15px;"></textarea>
+      <button type="submit" style="background:#111; color:white; padding:15px 30px; border:none; cursor:pointer; border-radius:8px;">Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>📧 Correo: <a href="mailto:contacto@munozsoftwaresolutions.com">contacto@munozsoftwaresolutions.com</a></p>
+    <p>📱 WhatsApp: <a href="https://wa.me/573242832384" target="_blank">+57 3242832384</a></p>
+    <p>&copy; 2025 Muñoz Software Solutions - Todos los derechos reservados.</p>
+  </footer>
+
+</body>
+</html>
